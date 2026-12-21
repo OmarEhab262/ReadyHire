@@ -20,9 +20,6 @@ I am incredibly proud of what my team and I have achieved. It was a long journey
 
 This project taught me a lot about real-world hiring problems, how AI can make recruitment smarter, and how technology can bridge the gap between talent and opportunity.
 
-## Project Code
+## Live Demo
 
-[View the project repository](https://lnkd.in/ekykzkw5)
-"""
-path=Path('/mnt/data/README.md')
-path.write_text(content,encoding='utf-8')
+[View the project](https://ready-hire-three.vercel.app/)
